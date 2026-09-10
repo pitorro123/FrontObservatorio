@@ -43,7 +43,7 @@
 }
 
 .gradientBlue {
-  background: linear-gradient(to bottom right, var(--obs-blue), var(--obs-bluemed));
+  background: linear-gradient(to right, #181E5E, #266DBE);
 }
 
 .gradientPurple {
@@ -88,4 +88,17 @@
 .cardBtn {
   margin-top: 24px;
   align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btnIcon {
+  width: 16px;
+  height: 16px;
+  transition: transform var(--transition-fast);
+}
+
+.cardBtn:hover .btnIcon {
+  transform: translateX(4px);
 }

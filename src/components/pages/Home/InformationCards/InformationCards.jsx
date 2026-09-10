@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import Icon from "../../../common/Icon/Icon.jsx";
 import Button from "../../../common/Button/Button.jsx";
 import { tarjetasInformacion } from "../../../../data/observatory.js";
@@ -20,6 +21,7 @@ export default function InformationCards() {
                 <p className={styles.cardDescription}>{card.descripcion}</p>
                 <Button to={card.boton.ruta} variant="ghost" className={styles.cardBtn}>
                   {card.boton.etiqueta}
+                  <ArrowRight className={styles.btnIcon} aria-hidden="true" />
                 </Button>
               </div>
           </article>
